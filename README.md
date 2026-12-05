@@ -1,0 +1,3 @@
+spare-tap
+
+npm test
